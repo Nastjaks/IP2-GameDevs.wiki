@@ -39,3 +39,15 @@ Open Window/General/Testruner.
 Choose Editmode or Playmode (depending on what you want to test) and run it.
 
 The tests are defined in the project under IP2-GameDevs/Assets/Tests/EditMode or IP2-GameDevs/Assets/Tests/Playmode.
+
+## Build and play
+### via GitHub
+Buildprocess are run after each push into the main branch automatically (it may take a long time).
+If the build process has been completed successfully, you can click on the Actions tab and select the appropriate workflow.
+Scroll down to the artifacts and download the build folder.
+Open the folder and run the exe to start the game.
+
+### via Unity
+In the unityeditor you can build the project under File/Build and Run - choose Build and Run or just Build.
+- Build and Run: the game will run automatically after the build has been completed successfully.
+- Just Build: you can open the build folder and run the exe to start the game.
